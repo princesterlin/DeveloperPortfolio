@@ -1,0 +1,17 @@
+==========================================
+Name: Princesterlin | Roll No: 2601010130 
+Date: ./ShellScripts/sysinfo.sh3-12-2026
+==========================================
+--- CPU Info ---
+Model name:                              AMD Ryzen 5 7235HS
+Cores: 8
+--- Memory Info ---
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       522Mi        10Gi       4.1Mi       207Mi        11Gi
+--- Top 3 CPU Processes ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24664 15520 ?        Ss   15:00   0:00 /sbin/init
+root          87  0.0  0.1  34828 12104 ?        Ss   15:00   0:00 /usr/lib/systemd/systemd-udevd
+polkitd     1098  0.0  0.0 306444  8408 ?        Ssl  16:02   0:00 /usr/lib/polkit-1/polkitd --no-debug --log-level=notice
+==========================================
+Report generated successfully.
